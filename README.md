@@ -10,6 +10,14 @@
 
 A three-page curriculum vitae for physicians and faculty. Covers education, appointments, licensure, memberships, honors, teaching, grants, editorial roles, publications, presentations and patents in a small sans-serif type with dated entries in a right-hand column.
 
+## Who this is for
+
+Students and graduates of UTHSC College of Medicine (UTHSC) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UTHSC College of Medicine resume template, UTHSC College of Medicine resume, UTHSC College of Medicine CV, UTHSC resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
